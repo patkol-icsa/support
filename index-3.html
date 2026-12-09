@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAE Tube Ice – Support | PATKOL ICE SOLUTIONS</title>
+<meta name="description" content="Support for the PAE Tube Ice app by PATKOL ICE SOLUTIONS CO., LTD. ศูนย์ช่วยเหลือแอป PAE Tube Ice">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b2a4a;
+    --navy-2:#123d68;
+    --blue:#0a6ebd;
+    --blue-dark:#08548f;
+    --ice:#eef6fc;
+    --ice-line:#d3e6f5;
+    --ink:#17232f;
+    --muted:#5f6f7e;
+    --line:#e3eaf0;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --r-lg:18px;
+    --r-md:12px;
+    --shadow:0 1px 2px rgba(11,42,74,.04),0 8px 24px rgba(11,42,74,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"IBM Plex Sans Thai",-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Thai",Tahoma,sans-serif;
+    font-size:16px;line-height:1.65;
+  }
+  html[lang="th"] [data-lang="en"],
+  html[lang="en"] [data-lang="th"]{display:none!important}
+
+  a{color:var(--blue);text-decoration:none}
+  a:hover{color:var(--blue-dark)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header + hero ---------- */
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding-bottom:88px}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+  .brand{font-weight:600;font-size:14px;letter-spacing:.06em;opacity:.9}
+  .langs{display:flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.12)}
+  .langs button{
+    background:transparent;color:#fff;border:0;border-radius:999px;
+    padding:6px 16px;font:inherit;font-size:14px;cursor:pointer;min-width:56px
+  }
+  .langs button[aria-pressed="true"]{background:#fff;color:var(--navy);font-weight:600}
+
+  .hero-body{padding-top:40px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    color:#a9d0ef;background:rgba(255,255,255,.08);padding:4px 12px;border-radius:999px;margin-bottom:16px}
+  .hero h1{margin:0 0 8px;font-size:clamp(32px,6vw,46px);line-height:1.15;font-weight:700;letter-spacing:-.01em}
+  .hero p{margin:0;color:#cfe3f4;font-size:18px}
+
+  /* ---------- Cards ---------- */
+  main{margin-top:-56px;padding-bottom:56px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
+    box-shadow:var(--shadow);padding:36px;margin-bottom:28px
+  }
+  .card-head{margin-bottom:24px}
+  .card-head h2{margin:0;font-size:22px;line-height:1.3;color:var(--navy)}
+  .card-head p{margin:6px 0 0;color:var(--muted)}
+
+  /* ---------- Support card ---------- */
+  .support{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+  .mail{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    background:var(--blue);color:#fff;padding:14px 20px;border-radius:var(--r-md);
+    font-weight:600;font-size:17px;word-break:break-all;transition:background .15s
+  }
+  .mail:hover{background:var(--blue-dark);color:#fff}
+  .mail-note{margin:12px 0 0;font-size:14px;color:var(--muted);text-align:center}
+  .checklist{background:var(--ice);border:1px solid var(--ice-line);border-radius:var(--r-md);padding:20px 22px}
+  .checklist h3{margin:0 0 12px;font-size:15px;color:var(--navy)}
+  .checklist ol{margin:0;padding-left:20px}
+  .checklist li{margin:6px 0;padding-left:4px}
+
+  /* ---------- Contact blocks ---------- */
+  .block + .block{margin-top:32px;padding-top:32px;border-top:1px solid var(--line)}
+  .block h3{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .addr{margin:0 0 16px;line-height:1.7}
+  .addr strong{display:block;color:var(--navy);font-size:17px;margin-bottom:2px}
+
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+  .tile{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);border-radius:var(--r-md);background:#fbfdfe;
+    padding:16px 18px;min-height:76px;color:var(--ink);transition:border-color .15s,background .15s
+  }
+  a.tile:hover{border-color:var(--ice-line);background:var(--ice);color:var(--ink)}
+  .ico{
+    flex:0 0 40px;height:40px;border-radius:10px;background:var(--ice);color:var(--blue);
+    display:flex;align-items:center;justify-content:center
+  }
+  .tile .txt{min-width:0}
+  .lbl{font-size:13px;color:var(--muted);line-height:1.4}
+  .val{font-weight:600;color:var(--blue);line-height:1.45;overflow-wrap:anywhere}
+
+  .hot{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}
+
+  .agent{display:block}
+  .agent .country{font-weight:600;color:var(--navy);margin-bottom:2px}
+  .agent .lbl{margin-bottom:10px}
+  .agent a{display:flex;align-items:center;gap:8px;font-weight:600;padding:3px 0;overflow-wrap:anywhere}
+  .agent svg{flex:0 0 16px;color:var(--muted)}
+
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--blue);color:var(--blue);
+    padding:11px 18px;border-radius:var(--r-md);font-weight:600;transition:background .15s
+  }
+  .btn:hover{background:var(--ice)}
+  .btn.ghost{border-color:var(--line);color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--ice-line)}
+
+  footer{padding:8px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+  footer p{margin:4px 0}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:760px){
+    .support{grid-template-columns:1fr;gap:24px}
+    .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 16px}
+    .hero{padding-bottom:76px}
+    .hero-body{padding-top:24px}
+    .card{padding:24px 20px;margin-bottom:20px}
+    .g2{grid-template-columns:1fr}
+    .grid{gap:12px}
+    .tile{padding:14px 16px;min-height:0}
+    .block + .block{margin-top:28px;padding-top:28px}
+    .actions{flex-direction:column}
+    .btn{justify-content:center}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand">PATKOL ICE SOLUTIONS</div>
+      <div class="langs" role="group" aria-label="Language">
+        <button type="button" data-set="th" aria-pressed="true">ไทย</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <div class="hero-body">
+      <span class="eyebrow"><span data-lang="th">ศูนย์ช่วยเหลือ</span><span data-lang="en">Support</span></span>
+      <h1>PAE Tube Ice</h1>
+      <p data-lang="th">ผู้ช่วยส่วนตัวสำหรับธุรกิจน้ำแข็งของคุณ</p>
+      <p data-lang="en">Your personal assistant for your ice business</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- App support -->
+  <section class="card" id="contact">
+    <div class="card-head">
+      <h2 data-lang="th">ติดต่อฝ่ายซัพพอร์ตแอป</h2>
+      <h2 data-lang="en">Contact App Support</h2>
+      <p data-lang="th">หากมีข้อสงสัยหรือพบปัญหาในการใช้งานแอป ส่งอีเมลถึงเราได้เลย</p>
+      <p data-lang="en">If you have a question or a problem using the app, send us an email.</p>
+    </div>
+
+    <div class="support">
+      <div>
+        <a class="mail" href="mailto:pae@patkolicesolutions.com?subject=PAE%20Tube%20Ice%20Support">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2"/></svg>
+          pae@patkolicesolutions.com
+        </a>
+        <p class="mail-note" data-lang="th">แตะเพื่อเปิดแอปอีเมล</p>
+        <p class="mail-note" data-lang="en">Tap to open your email app</p>
+      </div>
+
+      <div class="checklist">
+        <h3 data-lang="th">กรุณาแจ้งข้อมูลดังนี้ เพื่อให้เราช่วยได้เร็วขึ้น</h3>
+        <h3 data-lang="en">Please include the following so we can help faster</h3>
+        <ol data-lang="th">
+          <li>ชื่อผู้ใช้ ตามที่ใช้เข้าสู่ระบบ</li>
+          <li>เวอร์ชันของแอป (ดูได้ที่เมนู เกี่ยวกับแอป)</li>
+          <li>ข้อมูลอุปกรณ์ เช่น ยี่ห้อ รุ่น เวอร์ชันของระบบ</li>
+          <li>เรื่องที่ต้องการติดต่อหรือปัญหาการใช้งาน</li>
+          <li>รายละเอียดเพิ่มเติม เช่น ข้อความหรือรูปภาพหน้าจอ</li>
+        </ol>
+        <ol data-lang="en">
+          <li>Your username (the one you use to sign in)</li>
+          <li>App version (see the About menu in the app)</li>
+          <li>Your device: brand, model and OS version</li>
+          <li>What you need help with or the problem you have</li>
+          <li>Any extra details, such as the message shown or a screenshot</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company contact -->
+  <section class="card" id="company">
+    <div class="card-head">
+      <h2 data-lang="th">ติดต่อบริษัทและศูนย์บริการ</h2>
+      <h2 data-lang="en">Company and service centers</h2>
+    </div>
+
+    <!-- Head office -->
+    <div class="block">
+      <h3 data-lang="th">สำนักงานใหญ่</h3>
+      <h3 data-lang="en">Head office</h3>
+      <p class="addr" data-lang="th"><strong>บริษัท พัฒน์กล ไอซ์ โซลูชั่นส์ จำกัด</strong>129 หมู่ที่ 3 ถ.เพชรเกษม กม.129 ต.ห้วยโรง อ.เขาย้อย จ.เพชรบุรี 76140</p>
+      <p class="addr" data-lang="en"><strong>PATKOL ICE SOLUTIONS CO., LTD.</strong>129 Moo 3, Phet Kasem Road (Km. 129), Huai Rong, Khao Yoi, Phetchaburi 76140, Thailand</p>
+      <div class="grid g2">
+        <a class="tile" href="tel:+6632566205">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <span class="txt">
+            <span class="lbl" data-lang="th">โทรศัพท์</span><span class="lbl" data-lang="en">Phone</span>
+            <span class="val" style="display:block">032 566 205-9</span>
+          </span>
+        </a>
+        <a class="tile" href="mailto:info@patkolicesolutions.com">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2"/></svg></span>
+          <span class="txt">
+            <span class="lbl" data-lang="th">อีเมลทั่วไป</span><span class="lbl" data-lang="en">General email</span>
+            <span class="val" style="display:block">info@patkolicesolutions.com</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hotlines -->
+    <div class="block">
+      <h3 data-lang="th">สายด่วนศูนย์บริการ (ประเทศไทย)</h3>
+      <h3 data-lang="en">Service hotlines (Thailand)</h3>
+      <div class="grid g4">
+        <a class="tile hot" href="tel:+66953672311">
+          <span class="lbl"><span data-lang="th">ภาคกลาง</span><span data-lang="en">Central</span></span>
+          <span class="val">095 367 2311</span>
+        </a>
+        <a class="tile hot" href="tel:+66953672312">
+          <span class="lbl"><span data-lang="th">ภาคอีสาน</span><span data-lang="en">Northeast</span></span>
+          <span class="val">095 367 2312</span>
+        </a>
+        <a class="tile hot" href="tel:+66953672313">
+          <span class="lbl"><span data-lang="th">ภาคเหนือ</span><span data-lang="en">North</span></span>
+          <span class="val">095 367 2313</span>
+        </a>
+        <a class="tile hot" href="tel:+66953672314">
+          <span class="lbl"><span data-lang="th">ภาคใต้</span><span data-lang="en">South</span></span>
+          <span class="val">095 367 2314</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- International -->
+    <div class="block">
+      <h3 data-lang="th">ตัวแทนต่างประเทศ</h3>
+      <h3 data-lang="en">International agents</h3>
+      <div class="grid g2">
+        <div class="tile agent">
+          <div class="country"><span data-lang="th">อินโดนีเซีย</span><span data-lang="en">Indonesia</span></div>
+          <div class="lbl">PT. Indonesia Patkol Service LTD.</div>
+          <a href="tel:+622122302397"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>+62 (021) 22302397</a>
+          <a href="mailto:indonesia@patkol.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2"/></svg>indonesia@patkol.com</a>
+        </div>
+        <div class="tile agent">
+          <div class="country"><span data-lang="th">ฟิลิปปินส์</span><span data-lang="en">Philippines</span></div>
+          <div class="lbl">Patkol Philippines Corporation</div>
+          <a href="tel:+63287096519"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>+63 (02) 8709-6519</a>
+          <a href="mailto:philippines@patkol.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="2"/></svg>philippines@patkol.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="https://www.patkolicesolutions.com/index.php/th/contact-us" target="_blank" rel="noopener">
+        <span data-lang="th">ช่องทางติดต่อทั้งหมดและศูนย์บริการภูมิภาค</span>
+        <span data-lang="en">All contacts and regional service centers</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a class="btn ghost" href="https://www.facebook.com/Patkolicesolutions" target="_blank" rel="noopener">
+        Facebook · Patkolicesolutions
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 PATKOL ICE SOLUTIONS CO., LTD.</p>
+    <p data-lang="th">PAE Tube Ice เป็นแอปสำหรับลูกค้าที่ใช้เครื่องทำน้ำแข็ง PATKOL</p>
+    <p data-lang="en">PAE Tube Ice is an app for customers using PATKOL ice machines.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('.langs button');
+  function setLang(l){
+    root.setAttribute('lang', l);
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-set') === l ? 'true' : 'false'); });
+    try { localStorage.setItem('pae-support-lang', l); } catch(e){}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('pae-support-lang'); } catch(e){}
+  var q = new URLSearchParams(location.search).get('lang');
+  var initial = (q === 'th' || q === 'en') ? q
+              : (saved === 'th' || saved === 'en') ? saved
+              : ((navigator.language || '').toLowerCase().indexOf('th') === 0 ? 'th' : 'en');
+  setLang(initial);
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-set')); }); });
+})();
+</script>
+</body>
+</html>
